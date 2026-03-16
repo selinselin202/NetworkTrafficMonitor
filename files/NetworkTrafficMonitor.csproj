@@ -1,0 +1,21 @@
+﻿Bunun olas─▒ nedenleri ┼şunlar olabilir:
+  * Yerle┼şik bir dotnet komutunu yanl─▒┼ş yazd─▒n─▒z.
+  * Bir .NET program─▒n─▒ y├╝r├╝tmeyi ama├ğlad─▒n─▒z ancak dotnet-run@
+<Project Sdk=Microsoft.NET.Sdk.Web>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include=Microsoft.AspNetCore.OpenApi Version=8.0.0 />
+    <PackageReference Include=Swashbuckle.AspNetCore Version=6.5.0 />
+    <PackageReference Include=SharpPcap Version=6.3.1 />
+    <PackageReference Include=PacketDotNet Version=1.4.7 />
+  </ItemGroup>
+
+</Project>
+@ mevcut de─şil.
+  * Bir genel arac─▒ ├ğal─▒┼şt─▒rmay─▒ ama├ğlad─▒n─▒z ancak YOL dizininde bu ada sahip dotnet ├Ân eki olan bir y├╝r├╝t├╝lebilir dosya bulunamad─▒.
